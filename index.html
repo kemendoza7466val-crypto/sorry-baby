@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    padding:20px;
+}
+
+.card{
+    background:white;
+    max-width:750px;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    animation:fadeIn 1.5s ease;
+}
+
+.heart{
+    font-size:60px;
+    animation:pulse 1.2s infinite;
+}
+
+h1{
+    color:#ff4d6d;
+    margin:15px 0;
+}
+
+p{
+    color:#555;
+    line-height:1.8;
+    font-size:18px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 28px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+    margin-top:20px;
+    color:#ff4d6d;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.signature{
+    margin-top:30px;
+    color:#888;
+    font-style:italic;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.15);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+
+    <h1>I'm Sorry, Baby</h1>
+
+    <p>
+        I know you're hurt, and I'm truly sorry.
+        I never wanted to make you feel unimportant or unloved.
+        If I could take back the things that hurt you, I would.
+        <br><br>
+        I want you to know that I love you so much.
+        You mean more to me than you probably realize, and I don't want to lose you.
+        Every moment with you is special to me, and I still choose you every day.
+        <br><br>
+        I'm not asking you to forget everything immediately.
+        I just hope you can see that I'm sincere when I say:
+        <br><br>
+        <strong>I love you, and I'm sorry.</strong>
+        ❤️
+    </p>
+
+    <button onclick="showLove()">
+        One More Thing ❤️
+    </button>
+
+    <div id="loveMessage" class="hidden">
+        Please forgive me, baby. I love you more than words can explain. ❤️
+    </div>
+
+    <div class="signature">
+        Made by Ken, your baby ❤️
+    </div>
+</div>
+
+<script>
+function showLove(){
+    document.getElementById("loveMessage").style.display = "block";
+}
+</script>
+
+</body>
+  </html>
